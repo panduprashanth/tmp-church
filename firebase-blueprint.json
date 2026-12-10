@@ -1,0 +1,104 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "Church members, pastors, and administrators",
+      "properties": {
+        "id": { "type": "string", "description": "User ID" },
+        "name": { "type": "string", "description": "Full Name" },
+        "email": { "type": "string", "description": "Email address" },
+        "role": { "type": "string", "description": "Role (admin, pastor, member)" },
+        "avatar": { "type": "string", "description": "Avatar image URL" },
+        "phone": { "type": "string", "description": "Phone number" },
+        "department": { "type": "string", "description": "Ministry department" },
+        "joinedDate": { "type": "string", "description": "Membership join date" }
+      },
+      "required": ["id", "name", "email", "role"]
+    },
+    "prayer_requests": {
+      "title": "Prayer Requests",
+      "description": "Prayer requests submitted by church members",
+      "properties": {
+        "id": { "type": "string", "description": "Prayer request ID" },
+        "userId": { "type": "string", "description": "ID of requesting user" },
+        "userName": { "type": "string", "description": "Name of requesting user" },
+        "userAvatar": { "type": "string", "description": "User avatar URL" },
+        "title": { "type": "string", "description": "Prayer request title" },
+        "description": { "type": "string", "description": "Prayer details" },
+        "category": { "type": "string", "description": "Prayer category" },
+        "isAnonymous": { "type": "boolean", "description": "Whether request is anonymous" },
+        "prayerCount": { "type": "number", "description": "Number of believers praying" },
+        "prayedUserIds": { "type": "array", "items": { "type": "string" }, "description": "IDs of users who prayed" },
+        "createdAt": { "type": "string", "description": "Creation timestamp" },
+        "status": { "type": "string", "description": "Status (active, answered)" }
+      },
+      "required": ["id", "title", "description"]
+    },
+    "events": {
+      "title": "Events",
+      "description": "Church services and fellowship events",
+      "properties": {
+        "id": { "type": "string", "description": "Event ID" },
+        "title": { "type": "string", "description": "Event title" },
+        "date": { "type": "string", "description": "Event date" },
+        "time": { "type": "string", "description": "Event start time" },
+        "location": { "type": "string", "description": "Event location" },
+        "category": { "type": "string", "description": "Event category" },
+        "description": { "type": "string", "description": "Event description" },
+        "imageUrl": { "type": "string", "description": "Event cover image" },
+        "organizer": { "type": "string", "description": "Organizer name" },
+        "attendeeCount": { "type": "number", "description": "Number of attendees" },
+        "isRegistered": { "type": "boolean", "description": "Registration flag" }
+      },
+      "required": ["id", "title", "date", "location"]
+    },
+    "sermons": {
+      "title": "Sermons",
+      "description": "Sermon messages and video archives",
+      "properties": {
+        "id": { "type": "string", "description": "Sermon ID" },
+        "title": { "type": "string", "description": "Sermon title" },
+        "speaker": { "type": "string", "description": "Preacher / Speaker name" },
+        "date": { "type": "string", "description": "Sermon date" },
+        "duration": { "type": "string", "description": "Sermon duration" },
+        "youtubeId": { "type": "string", "description": "YouTube video ID" },
+        "category": { "type": "string", "description": "Series or topic category" },
+        "description": { "type": "string", "description": "Sermon summary" },
+        "thumbnailUrl": { "type": "string", "description": "Thumbnail image URL" },
+        "notes": { "type": "array", "items": { "type": "string" }, "description": "Key sermon outline notes" },
+        "isLive": { "type": "boolean", "description": "Whether currently broadcasting live" }
+      },
+      "required": ["id", "title", "speaker", "youtubeId"]
+    },
+    "meetings": {
+      "title": "Meetings",
+      "description": "Jitsi virtual video meeting rooms",
+      "properties": {
+        "id": { "type": "string", "description": "Meeting ID" },
+        "title": { "type": "string", "description": "Meeting title" },
+        "description": { "type": "string", "description": "Meeting description" },
+        "jitsiRoomName": { "type": "string", "description": "Jitsi room slug" },
+        "scheduledTime": { "type": "string", "description": "Scheduled start time ISO string" },
+        "durationMinutes": { "type": "number", "description": "Duration in minutes" },
+        "hostName": { "type": "string", "description": "Host name" },
+        "hostRole": { "type": "string", "description": "Host role (admin, pastor)" },
+        "targetGroup": { "type": "string", "description": "Target audience / group" },
+        "status": { "type": "string", "description": "Status (upcoming, live, ended)" }
+      },
+      "required": ["id", "title", "jitsiRoomName"]
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Church announcement push notifications",
+      "properties": {
+        "id": { "type": "string", "description": "Notification ID" },
+        "title": { "type": "string", "description": "Notification title" },
+        "message": { "type": "string", "description": "Notification message body" },
+        "timestamp": { "type": "string", "description": "Timestamp" },
+        "read": { "type": "boolean", "description": "Read state" },
+        "type": { "type": "string", "description": "Type (general, event, prayer, live)" }
+      },
+      "required": ["id", "title", "message"]
+    }
+  }
+}

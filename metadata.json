@@ -1,0 +1,6 @@
+{
+  "name": "TMP CHURCH",
+  "description": "Official mobile app for TMP CHURCH featuring live streams, sermon archives, prayer requests, and church announcements.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

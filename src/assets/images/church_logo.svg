@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" width="2000" height="2000">
+  <defs>
+    <!-- Deep Royal Blue & Imperial Navy Background -->
+    <radialGradient id="bgRoyal" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="25%" stop-color="#1d4ed8" />
+      <stop offset="50%" stop-color="#1e3a8a" />
+      <stop offset="75%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+
+    <!-- Center Divine Light Burst -->
+    <radialGradient id="centerBurst" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="20%" stop-color="#fef08a" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#60a5fa" stop-opacity="0.4" />
+      <stop offset="75%" stop-color="#1e3a8a" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Master 3D Metallic Gold Gradient -->
+    <linearGradient id="gold3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="12%" stop-color="#fef08a" />
+      <stop offset="30%" stop-color="#f59e0b" />
+      <stop offset="55%" stop-color="#b45309" />
+      <stop offset="78%" stop-color="#fbbf24" />
+      <stop offset="90%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+
+    <!-- Shiny Light Gold Gradient for Highlighting -->
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#fef08a" />
+      <stop offset="65%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#92400e" />
+    </linearGradient>
+
+    <!-- Fire Candle Flame Gradient -->
+    <radialGradient id="flameGlow" cx="50%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#fef08a" />
+      <stop offset="55%" stop-color="#f97316" />
+      <stop offset="85%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="divineGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComponentTransfer in="blur" result="boost">
+        <feFuncA type="linear" slope="1.8" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="boost" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Deep Drop Shadow -->
+    <filter id="heavyShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.9" />
+    </filter>
+
+    <!-- Text Arcs -->
+    <!-- Telugu Curved Path (Under Bible) -->
+    <path id="teluguArc" d="M 360,1350 A 680,680 0 0,0 1640,1350" fill="none" />
+    <!-- English Outer Curved Path -->
+    <path id="englishArc" d="M 280,1460 A 820,820 0 0,0 1720,1460" fill="none" />
+  </defs>
+
+  <!-- 1. Full Royal Blue Canvas -->
+  <rect width="2000" height="2000" fill="url(#bgRoyal)" />
+
+  <!-- 2. Volumetric Sunburst Rays -->
+  <g opacity="0.38" stroke="url(#gold3D)" stroke-width="4">
+    <line x1="1000" y1="960" x2="1000" y2="20" />
+    <line x1="1000" y1="960" x2="1000" y2="1980" />
+    <line x1="1000" y1="960" x2="20" y2="960" />
+    <line x1="1000" y1="960" x2="1980" y2="960" />
+    <line x1="1000" y1="960" x2="300" y2="260" />
+    <line x1="1000" y1="960" x2="1700" y2="1660" />
+    <line x1="1000" y1="960" x2="1700" y2="260" />
+    <line x1="1000" y1="960" x2="300" y2="1660" />
+    <line x1="1000" y1="960" x2="620" y2="100" />
+    <line x1="1000" y1="960" x2="1380" y2="1820" />
+    <line x1="1000" y1="960" x2="1380" y2="100" />
+    <line x1="1000" y1="960" x2="620" y2="1820" />
+    <line x1="1000" y1="960" x2="140" y2="580" />
+    <line x1="1000" y1="960" x2="1860" y2="1340" />
+    <line x1="1000" y1="960" x2="1860" y2="580" />
+    <line x1="1000" y1="960" x2="140" y2="1340" />
+    <line x1="1000" y1="960" x2="450" y2="410" />
+    <line x1="1000" y1="960" x2="1550" y2="1510" />
+    <line x1="1000" y1="960" x2="1550" y2="410" />
+    <line x1="1000" y1="960" x2="450" y2="1510" />
+  </g>
+
+  <!-- 3. Central Divine Light Burst -->
+  <circle cx="1000" cy="960" r="880" fill="url(#centerBurst)" />
+
+  <!-- 4. Outer Ornate Golden Seal Border -->
+  <!-- Outer Beaded Rim -->
+  <circle cx="1000" cy="1000" r="950" fill="none" stroke="url(#gold3D)" stroke-width="12" filter="url(#heavyShadow)" />
+  <circle cx="1000" cy="1000" r="924" fill="none" stroke="#fef08a" stroke-width="6" stroke-dasharray="20 12" opacity="0.95" />
+
+  <!-- Main Heavy Gold Baroque Frame Ring -->
+  <circle cx="1000" cy="1000" r="880" fill="none" stroke="url(#gold3D)" stroke-width="56" filter="url(#heavyShadow)" />
+  <circle cx="1000" cy="1000" r="848" fill="none" stroke="#fef08a" stroke-width="4" />
+  <circle cx="1000" cy="1000" r="760" fill="none" stroke="url(#gold3D)" stroke-width="20" />
+
+  <!-- Baroque Laurel Wreath & Filigree Ornaments on Border -->
+  <g fill="url(#gold3D)" filter="url(#divineGlow)">
+    <!-- Top Crown Star -->
+    <polygon points="1000,60 1015,95 1050,95 1022,116 1032,150 1000,128 968,150 978,116 950,95 985,95" />
+
+    <!-- Filigree Leaf Patterns on Side Borders -->
+    <path d="M 250 720 C 210 600, 190 460, 250 340 C 270 400, 320 460, 290 560 C 270 620, 260 680, 250 720 Z" />
+    <path d="M 220 840 C 170 740, 170 620, 210 520 C 240 570, 280 620, 260 700 Z" />
+    <path d="M 1750 720 C 1790 600, 1810 460, 1750 340 C 1730 400, 1680 460, 1710 560 C 1730 620, 1740 680, 1750 720 Z" />
+    <path d="M 1780 840 C 1830 740, 1830 620, 1790 520 C 1760 570, 1720 620, 1740 700 Z" />
+  </g>
+
+  <!-- ==================== EMBLEM SYMBOLS ==================== -->
+
+  <!-- 5. TOP SYMBOL: Holy Spirit Dove Outstretched -->
+  <g filter="url(#divineGlow)">
+    <!-- Backlight Glow for Dove -->
+    <ellipse cx="1000" cy="420" rx="320" ry="160" fill="#ffffff" opacity="0.5" />
+    <ellipse cx="1000" cy="420" rx="200" ry="100" fill="#fef08a" opacity="0.75" />
+
+    <!-- Left Wing Feathers -->
+    <path d="M 1000 450 C 910 320, 690 190, 610 270 C 570 310, 650 380, 760 410 C 850 430, 930 440, 1000 450 Z" fill="#fef08a" opacity="0.9" />
+    <path d="M 1000 440 C 900 300, 680 170, 600 250 C 630 210, 800 250, 900 330 C 950 376, 984 416, 1000 440 Z" fill="#ffffff" />
+    <path d="M 950 400 C 860 296, 710 220, 640 284 C 696 264, 820 316, 896 376 Z" fill="#e0f2fe" />
+
+    <!-- Right Wing Feathers -->
+    <path d="M 1000 450 C 1090 320, 1310 190, 1390 270 C 1430 310, 1350 380, 1240 410 C 1150 430, 1070 440, 1000 450 Z" fill="#fef08a" opacity="0.9" />
+    <path d="M 1000 440 C 1100 300, 1320 170, 1400 250 C 1370 210, 1200 250, 1100 330 C 1050 376, 1016 416, 1000 440 Z" fill="#ffffff" />
+    <path d="M 1050 400 C 1140 296, 1290 220, 1360 284 C 1304 264, 1180 316, 1104 376 Z" fill="#e0f2fe" />
+
+    <!-- Dove Tail Feathers -->
+    <path d="M 964 464 L 1000 560 L 1036 464 Z" fill="#ffffff" />
+    <path d="M 944 460 L 984 544 L 1000 464 Z" fill="#fef08a" />
+    <path d="M 1056 460 L 1016 544 L 1000 464 Z" fill="#fef08a" />
+
+    <!-- Dove Head & Body facing downwards -->
+    <ellipse cx="1000" cy="430" rx="40" ry="60" fill="#ffffff" />
+    <circle cx="1000" cy="384" r="28" fill="#ffffff" />
+    <!-- Beak -->
+    <polygon points="1000,412 988,430 1012,430" fill="#f59e0b" />
+    <!-- Olive Branch -->
+    <path d="M 1000 420 C 956 440, 930 420, 904 432" stroke="#16a34a" stroke-width="6" fill="none" />
+    <circle cx="908" cy="428" r="7" fill="#22c55e" />
+    <circle cx="932" cy="424" r="7" fill="#22c55e" />
+  </g>
+
+  <!-- 6. CENTER SYMBOL: Golden 7-Branch Menorah with 7 Flaming Candles -->
+  <g filter="url(#divineGlow)" transform="translate(0, 30)">
+    <!-- Menorah Central Base & Column -->
+    <path d="M 916 960 L 1084 960 L 1052 896 L 1016 896 L 1016 670 L 1044 670 L 1044 640 L 956 640 L 956 670 L 984 670 L 984 896 L 948 896 Z" fill="url(#goldHighlight)" stroke="#ffffff" stroke-width="3" />
+
+    <!-- 6 Curved Branches -->
+    <path d="M 640 600 L 640 644 C 640 840, 960 864, 984 864 L 984 820 C 916 820, 696 776, 696 644 L 696 600 Z" fill="url(#goldHighlight)" stroke="#fef08a" stroke-width="2" />
+    <path d="M 1360 600 L 1360 644 C 1360 840, 1040 864, 1016 864 L 1016 820 C 1084 820, 1304 776, 1304 644 L 1304 600 Z" fill="url(#goldHighlight)" stroke="#fef08a" stroke-width="2" />
+
+    <path d="M 756 600 L 756 644 C 756 776, 960 796, 984 796 L 984 756 C 916 756, 808 724, 808 644 L 808 600 Z" fill="url(#goldHighlight)" stroke="#fef08a" stroke-width="2" />
+    <path d="M 1244 600 L 1244 644 C 1244 776, 1040 796, 1016 796 L 1016 756 C 1084 756, 1192 724, 1192 644 L 1192 600 Z" fill="url(#goldHighlight)" stroke="#fef08a" stroke-width="2" />
+
+    <path d="M 872 600 L 872 644 C 872 724, 960 736, 984 736 L 984 696 C 936 696, 916 684, 916 644 L 916 600 Z" fill="url(#goldHighlight)" stroke="#fef08a" stroke-width="2" />
+    <path d="M 1128 600 L 1128 644 C 1128 724, 1040 736, 1016 736 L 1016 696 C 1064 696, 1084 684, 1084 644 L 1084 600 Z" fill="url(#goldHighlight)" stroke="#fef08a" stroke-width="2" />
+
+    <!-- 7 Lamp Cups -->
+    <g fill="url(#gold3D)" stroke="#ffffff" stroke-width="2">
+      <path d="M 620 600 L 660 600 L 650 628 L 630 628 Z" />
+      <path d="M 736 600 L 776 600 L 766 628 L 746 628 Z" />
+      <path d="M 852 600 L 892 600 L 882 628 L 862 628 Z" />
+      <path d="M 980 580 L 1020 580 L 1010 612 L 990 612 Z" />
+      <path d="M 1108 600 L 1148 600 L 1138 628 L 1118 628 Z" />
+      <path d="M 1224 600 L 1264 600 L 1254 628 L 1234 628 Z" />
+      <path d="M 1340 600 L 1380 600 L 1370 628 L 1350 628 Z" />
+    </g>
+
+    <!-- 7 Burning Candle Flames -->
+    <g filter="url(#divineGlow)">
+      <!-- Flame 1 -->
+      <circle cx="640" cy="570" r="30" fill="url(#flameGlow)" />
+      <path d="M 640 536 C 620 564, 620 588, 640 600 C 660 588, 660 564, 640 536 Z" fill="#ffffff" />
+
+      <!-- Flame 2 -->
+      <circle cx="756" cy="570" r="30" fill="url(#flameGlow)" />
+      <path d="M 756 536 C 736 564, 736 588, 756 600 C 776 588, 776 564, 756 536 Z" fill="#ffffff" />
+
+      <!-- Flame 3 -->
+      <circle cx="872" cy="570" r="30" fill="url(#flameGlow)" />
+      <path d="M 872 536 C 852 564, 852 588, 872 600 C 892 588, 892 564, 872 536 Z" fill="#ffffff" />
+
+      <!-- Flame 4 (Center Flame) -->
+      <circle cx="1000" cy="544" r="36" fill="url(#flameGlow)" />
+      <path d="M 1000 500 C 976 536, 976 564, 1000 576 C 1024 564, 1024 536, 1000 500 Z" fill="#ffffff" />
+
+      <!-- Flame 5 -->
+      <circle cx="1128" cy="570" r="30" fill="url(#flameGlow)" />
+      <path d="M 1128 536 C 1108 564, 1108 588, 1128 600 C 1148 588, 1148 564, 1128 536 Z" fill="#ffffff" />
+
+      <!-- Flame 6 -->
+      <circle cx="1244" cy="570" r="30" fill="url(#flameGlow)" />
+      <path d="M 1244 536 C 1224 564, 1224 588, 1244 600 C 1264 588, 1264 564, 1244 536 Z" fill="#ffffff" />
+
+      <!-- Flame 7 -->
+      <circle cx="1360" cy="570" r="30" fill="url(#flameGlow)" />
+      <path d="M 1360 536 C 1340 564, 1340 588, 1360 600 C 1380 588, 1380 564, 1360 536 Z" fill="#ffffff" />
+    </g>
+  </g>
+
+  <!-- 7. LOWER SYMBOL: Open Holy Bible -->
+  <g filter="url(#divineGlow)" transform="translate(0, 40)">
+    <!-- Bible Leather Base Spine -->
+    <path d="M 680 1100 C 840 1136, 960 1150, 1000 1190 C 1040 1150, 1160 1136, 1320 1100 L 1350 1240 C 1170 1276, 1040 1290, 1000 1324 C 960 1290, 830 1276, 650 1240 Z" fill="#78350f" stroke="url(#gold3D)" stroke-width="8" />
+
+    <!-- Open Pages -->
+    <path d="M 670 1090 C 830 1124, 950 1136, 996 1180 L 996 1284 C 950 1252, 830 1240, 660 1210 Z" fill="url(#goldHighlight)" stroke="#ffffff" stroke-width="3" />
+    <path d="M 690 1110 C 836 1140, 940 1150, 990 1186 L 990 1272 C 940 1244, 836 1234, 680 1210 Z" fill="#fffbeb" opacity="0.95" />
+
+    <path d="M 1330 1090 C 1170 1124, 1050 1136, 1004 1180 L 1004 1284 C 1050 1252, 1170 1240, 1340 1210 Z" fill="url(#goldHighlight)" stroke="#ffffff" stroke-width="3" />
+    <path d="M 1310 1110 C 1164 1140, 1060 1150, 1010 1186 L 1010 1272 C 1060 1244, 1164 1234, 1320 1210 Z" fill="#fffbeb" opacity="0.95" />
+
+    <!-- Spine Divider Line -->
+    <line x1="1000" y1="1180" x2="1000" y2="1300" stroke="#b45309" stroke-width="6" />
+
+    <!-- Embossed Holy Cross on Left Page -->
+    <g transform="translate(810, 1144)">
+      <rect x="0" y="0" width="16" height="64" rx="4" fill="url(#gold3D)" stroke="#ffffff" stroke-width="1.6" />
+      <rect x="-16" y="16" width="48" height="16" rx="4" fill="url(#gold3D)" stroke="#ffffff" stroke-width="1.6" />
+    </g>
+
+    <!-- Faint Scripture Lines on Right Page -->
+    <g stroke="#d97706" stroke-width="4" opacity="0.65" stroke-linecap="round">
+      <line x1="1050" y1="1156" x2="1260" y2="1132" />
+      <line x1="1050" y1="1176" x2="1250" y2="1152" />
+      <line x1="1050" y1="1196" x2="1240" y2="1172" />
+      <line x1="1050" y1="1216" x2="1230" y2="1192" />
+    </g>
+  </g>
+
+  <!-- 8. CURVED TELUGU ARC TEXT: "తేజోమహిమ ప్రత్యక్షత" -->
+  <g filter="url(#divineGlow)">
+    <text font-family="'Noto Sans Telugu', 'Segoe UI', 'Gautami', sans-serif" font-weight="900" font-size="104" fill="url(#gold3D)" letter-spacing="4">
+      <textPath href="#teluguArc" startOffset="50%" text-anchor="middle">
+        తేజోమహిమ ప్రత్యక్షత
+      </textPath>
+    </text>
+  </g>
+
+  <!-- 9. CURVED ENGLISH ARC TEXT: "TEJOMAHIMA PRATHYAKSHATHA" -->
+  <g filter="url(#divineGlow)">
+    <text font-family="'Plus Jakarta Sans', 'Segoe UI', 'Arial Black', sans-serif" font-weight="900" font-size="84" fill="url(#goldHighlight)" letter-spacing="10">
+      <textPath href="#englishArc" startOffset="50%" text-anchor="middle">
+        TEJOMAHIMA PRATHYAKSHATHA
+      </textPath>
+    </text>
+  </g>
+
+  <!-- Side Star Embellishments -->
+  <g fill="url(#gold3D)" filter="url(#divineGlow)">
+    <polygon points="300,1420 312,1390 336,1420 312,1450" />
+    <polygon points="1700,1420 1712,1390 1736,1420 1712,1450" />
+  </g>
+</svg>
